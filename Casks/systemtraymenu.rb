@@ -1,6 +1,6 @@
 cask "systemtraymenu" do
-  version "3.2.19"
-  sha256 "35422d84e280cbaf14c06a30a7dbaba6c103ff781b08fc37375ade1f8d772ac8"
+  version "3.2.34"
+  sha256 "d3debbc8df72043ea8ca83ef67b28d03f4a07c71c80d34862dbfb51b8414977e"
 
   url "https://hofknecht.eu/systemtraymenu/download/#{version}/SystemTrayMenu-#{version}-macos-arm64.zip"
   name "SystemTrayMenu"
